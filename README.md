@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Full-Stack Software Engineer 🇲🇦 | Spring Boot • React • React Native | Building projects, learning every day, and turning ideas into code ✨
+Full-Stack Software Engineer 🇲🇦 | Spring Boot • React • React Native | Building projects, learning every day, and turning ideas into code✨
 
 🔭 &nbsp;I'm currently working on **full-stack apps &amp; open-source projects**  
 🌱 &nbsp;I'm currently learning **Angular, system design, and cloud technologies**  
