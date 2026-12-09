@@ -12,14 +12,6 @@
 
 Full-Stack Software Engineer 🇲🇦 | Spring Boot • React • React Native | Building projects, learning every day, and turning ideas into code✨
 
-🔭 &nbsp;I'm currently working on **full-stack apps &amp; open-source projects**  
-🌱 &nbsp;I'm currently learning **Angular, system design, and cloud technologies**  
-👯 &nbsp;I'm looking to collaborate on **Interesting web apps, open source, and anything that solves real problems**  
-🤔 &nbsp;I'm looking for help with **Writing cleaner architecture and becoming a better software engineer**  
-💬 &nbsp;Ask me about **Java • Spring Boot • React • React Native • SQL • Git and a lot more..**  
-😄 &nbsp;Pronouns: **She/Her**  
-⚡ &nbsp;Fun fact: **I enjoy debugging almost as much as I enjoy coding... almost.**
-
 ### 🛠️ Tech Stack
 
 <p align="left">
